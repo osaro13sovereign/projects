@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookie</title>
+    <style>
+        body {
+            margin: 50px;
+            padding: 75px;
+            background: linear-gradient(109.6deg, rgb(253, 199, 141) 11.3%, rgb(249, 143, 253) 100.2%);
+        }
+        .off {
+        margin: 10px auto;
+        font-size: 15px;
+        border-radius: 30px 20px;
+        background-color: black;
+        color: white;
+        padding: 10px 20px;
+        display: block;
+      }
+      .black {
+        background: linear-gradient(109.6deg, rgb(20, 30, 48) 11.2%, rgb(36, 59, 85) 91.1%);
+        color: white;
+      }
+      .black div {
+        background: #22313f;
+        color: white;
+        border-color: #393e46;
+      }
+      .black .page-layout {
+        background: #283739;
+      }
+    
+      .black button {
+        background-color: white;
+        color: black;
+      }
+      .black a {
+        color: #2c5d63;
+      }
+      .black .link:hover {
+         background: maroon;
+      }
+      .black .link {
+        border-color: #393e46;
+      }
+
+      .griddy img {
+        display: block;
+        height: 200px;
+        width: 100%;
+        border-radius: 15px;
+        transition: all 150ms ease-in-out;
+
+      }
+       
+      .griddy {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-gap: 15px;
+        justify-content: center;
+      }
+      .griddy img:hover {
+        transform: scale(1.3);
+      }
+      h1 {
+        text-align: center;
+      }
+      h2 {
+        text-align: center;
+        text-decoration: underline;
+        margin: 15px 15px;
+      }
+
+      .spark {
+        display: block;
+        max-width: 100%;
+        width: 400px;
+        height: 300px;
+        margin: 15px auto;
+        border-radius: 15px 15px;
+        transition-duration: .5s;
+        transition-timing-function: linear, ease-in-out;
+
+      }
+      .spark:hover {
+        transform: translate(20px, 20px) scale(1.5);
+        filter: contrast(85%);
+      }
+      p {
+        text-align: center;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+      }
+      div {
+        background: whitesmoke;
+        border-radius: 20px 20px;
+        border-style: solid;
+        border-color: aliceblue;
+      }
+      a {
+        text-decoration: none;
+      }
+      .link {
+        display: block;
+        margin: 0 auto;
+        padding: 25px 25px;
+        border-radius: 50%;
+        border-color: pink;
+      }
+      .link:hover {
+        background: aquamarine;
+        color:white;
+      }
+      .page-layout {
+        margin: 50px;
+        padding: 50px;
+        background: pink;
+        border-color: #ffc0d0;
+      }
+      div {
+        background: #FFB1B1;
+        border-color: #ffc0d0;
+      }
+      .chance {
+        font-size: large;
+        font-family: 'Courier New', Courier, monospace;
+        color: #c3195d;
+        padding: 10px 10px;
+      }
+
+    </style>
+</head>
+<body>
+<div>
+   <button class="off">
+    Dark Theme
+   </button>
+<div class="page-layout">
+   <h1>Books</h1>
+   <img src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/153/356/original/images_%283%29.jpg?1734943187" alt="books" class="spark">
+   <h2>There are different genres of books</h2>
+   <div class="griddy">
+   <img src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/153/357/original/download_%283%29.jpg?1734943226" alt="genres">
+   <img src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/153/358/original/quiz-genre.jpg?1734943273" alt="bookie">
+   <img src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/153/359/original/download_%284%29.jpg?1734943283" alt="more bookie">
+   <img src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/153/360/original/download_%285%29.jpg?1734943292" alt="alot bookie">
+   </div>
+   <p>A book genre is a category or style of book that describes the type of story being told, how it's constructed, and what it's about</p>
+   <p>Some examples of book genres include:</p>
+    <ul>
+        <li>Fiction: Genres like romance, mystery, science fiction, fairy tales, and adventure stories </li>
+        <li>Nonfiction: Genres like biographies, memoirs, and history</li>
+        <li>Travel: Genres like The Journey Matters by Jonathan Glancey and Vagabonding by Rolf Potts</li>
+        <li>Art & Photography: Genres like Wonderland by Annie Leibovitz and On Photography by Susan Sontag</li>
+    </ul>
+    <a href="https://en.wikipedia.org/wiki/List_of_writing_genres">Find out more on wikipedia!</a>
+
+    <p><strong><em>Books are paths that gives us a view of the world, a writer envisions, the beauty and chaos that lies within it.</em></strong></p>
+    <button class="link"><a href="https://www.goodreads.com/">check out goodreads for more on Books</a></button>
+</div>
+</div>  
+<p class="chance"><strong>Coded by Aibueku Osaro</strong></p>
+<script>
+    function darktheme()  {
+        let body = document.querySelector("body");
+        
+        if (body.classList.contains("black")) {
+            body.classList.remove("black");
+        } else {
+            body.classList.add("black");
+        }
+      }
+
+      let darkthememe = document.querySelector("button");
+      darkthememe.addEventListener("click", darktheme);
+    </script>
+</body>
+</html>
